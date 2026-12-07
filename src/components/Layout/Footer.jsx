@@ -20,7 +20,7 @@ export default function Footer () {
                     <div className='flex gap-3'>
                         <IconButton href="mailto:mail@koleton.dev" target="_blank" icon={<EmailIcon />} color="#1C5B74" logoColor={"#FFFFFF"} />
                         <IconButton href="https://www.linkedin.com/in/koleton-murray/" target="_blank" icon={<LinkedInIcon />} color="#0077B5" logoColor={"#FFFFFF"} />
-                        <IconButton href="https://github.com/koletonmurray" target="_blank" icon={<GitHubIcon />} color="#6e5494" logoColor={"#FFFFFF"} />
+                        <IconButton href="https://github.com/koleton-murray" target="_blank" icon={<GitHubIcon />} color="#6e5494" logoColor={"#FFFFFF"} />
                     </div>
                 </div>
             </div>

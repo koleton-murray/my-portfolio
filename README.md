@@ -25,7 +25,7 @@ If you’d like to run this project locally, follow these steps:
 
 ### **1. Clone the Repository**  
 ```bash
-git clone https://github.com/koletonmurray/my-portfolio.git
+git clone https://github.com/koleton-murray/my-portfolio.git
 ```
 
 ### **2. Run the Project**

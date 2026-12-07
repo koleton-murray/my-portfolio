@@ -156,7 +156,7 @@ const projectList = [
         title: "Sizzle & Stir Recipe App",
         subtitle: "I built this recipe app to give you the ability to store your favorite recipes in your pocket. At meal time pull out your phone and view your digital recipes. Search for recipes by ingredient, meal-type, or another category. This app has a focus on user-friendly design and intuitive navigation. I built this mobile app in Swift and it's ready to be added to the App Store.",
         skills: "Swift, UX Design, Mobile Development",
-        link: "https://github.com/koletonmurray/RecipeCatalog",
+        link: "https://github.com/koleton-murray/RecipeCatalog",
         carousel: [
             { image: SizzleStirWelcome, alt: "Sizzle & Stir Welcome Screen", label: "Welcome Screen", caption: "Users are greeted with a simple and clean welcome screen." },
             { image: SizzleStirCategories, alt: "Sizzle & Stir Categories", label: "Categories", caption: "Recipes are organized by category for easy browsing." },
@@ -167,7 +167,7 @@ const projectList = [
     {
         title: "Other Development Projects",
         subtitle: "In addition to the featured projects above, I've built other projects across web, mobile, backend, and data-focused domains. From class assignments to experimental tools and real-world prototypes, these projects showcase my range as a full-stack developer. Feel free to browse my repositories for code samples, ideas, and ongoing development.",
-        link: "https://github.com/koletonmurray",
+        link: "https://github.com/koleton-murray",
         linkText: "Explore my GitHub",
     }
 ]
