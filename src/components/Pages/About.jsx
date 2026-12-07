@@ -5,6 +5,8 @@ import Koleton from "../../assets/koleton-grad.jpg";
 import Nebo from "../../assets/koleton-nebo.png";
 import Timp from "../../assets/koleton-timp.png";
 
+import GoodreadsWidget from '../GoodReadsWidget';
+
 export default function About () {
     return (
         <>
@@ -102,6 +104,10 @@ export default function About () {
                         <h4 className="text-black text-lg">Eagle Scout</h4>
                         <p className="mb-0 text-midGray text-md">Boy Scouts of America</p>
                         <p className="text-black text-sm">Honed discipline, leadership, and community service.</p>
+                    </div>
+                    <div id="bookshelf">
+                        <EmojiRotator emojis={['📚', '📖', '🤓']} heading={'Recent Reads'}/>
+                        <GoodreadsWidget />
                     </div>
                 </div>
             </div>
